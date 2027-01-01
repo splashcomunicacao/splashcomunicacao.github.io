@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://splashcomunicacao.net/sitemap.xml
