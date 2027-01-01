@@ -12,7 +12,9 @@
 <meta property="og:description" content="Splash Comunicação, agência de marketing digital em Botucatu (SP) desde 2015. Gestão de redes sociais, Reels, tráfego pago no Meta Ads, design e sites para negócios locais.">
 <meta property="og:url" content="https://splashcomunicacao.net/">
 <meta property="og:image" content="https://splashcomunicacao.net/assets/compartilhar.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/assets/icone.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Splash Comunicação","url":"https://splashcomunicacao.net/","description":"Splash Comunicação, agência de marketing digital em Botucatu (SP) desde 2015. Gestão de redes sociais, Reels, tráfego pago no Meta Ads, design e sites para negócios locais.","telephone":"+55 14 99715-1440","email":"lucas@splashcomunicacao.net","foundingDate":"2015","address":{"@type":"PostalAddress","addressLocality":"Botucatu","addressRegion":"SP","addressCountry":"BR"},"sameAs":["https://www.instagram.com/splashcomunicacao/","https://www.facebook.com/splashcomunicacao"]}</script>
 <meta name="description" content="Splash Comunicação, agência de marketing digital em Botucatu (SP) desde 2015. Gestão de redes sociais, Reels, tráfego pago no Meta Ads, design e sites para negócios locais.">
 <script>(function(){var c=true;try{c=sessionStorage.getItem("splash-tema")!=="azul"}catch(e){}if(c)document.documentElement.classList.add("claro")})()</script>
@@ -47,8 +49,8 @@ p{margin:0 0 14px}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px}
 .btn.main{background:var(--ciano);color:var(--noite)}
 .btn.ghost{border-color:rgba(255,255,255,.45);color:#fff}
-.grad{background:var(--gradTxt);-webkit-background-clip:text;background-clip:text;color:transparent}
-.night .grad{background-image:linear-gradient(100deg,var(--ciano) 0%,var(--ciano) 45%,#e86ef0 75%,var(--amarelo) 100%)}
+.grad{color:#0b7fa6}
+.night .grad{color:var(--ciano)}
 /* marcação dos itens a confirmar */
 .ph{outline:2px dashed var(--amarelo);outline-offset:3px;border-radius:6px}
 .tag{display:inline-block;font:700 13px/1 Arial,sans-serif;background:var(--amarelo);color:var(--grafite);padding:5px 9px;border-radius:999px;vertical-align:middle;margin-left:6px}
@@ -256,7 +258,7 @@ a.logo:hover{transform:translateY(-4px) scale(1.04)}
 :root.claro .tema:hover{background:rgba(10,47,64,.06)}
 :root.claro .night{background:#eef9fd;color:var(--noite)}
 :root.claro .night .lead{color:#40606e}
-:root.claro .night .grad{background-image:var(--gradTxt)}
+:root.claro .night .grad{color:#0b7fa6}
 :root.claro .hero{background:radial-gradient(70% 90% at 78% 50%,#f6def9 0,#eef9fd 70%)}
 :root.claro .kicker{color:#086a8c}
 :root.claro .btn.ghost{border-color:rgba(10,47,64,.35);color:var(--noite)}
@@ -352,7 +354,7 @@ button.todas{cursor:pointer;font-family:inherit;background:none}
         <svg class="ic-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
         <svg class="ic-lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
       </button>
-      <a class="btn main" href="https://wa.me/5514997151440" id="wa-top">Fale com a gente</a>
+      <a class="btn main" href="https://wa.me/5514997151440" target="_blank" rel="noopener" id="wa-top">Fale com a gente</a>
     </div>
   </div>
 </header>
@@ -365,7 +367,7 @@ button.todas{cursor:pointer;font-family:inherit;background:none}
       <h1>Postar não é estratégia<br>A gente faz sua marca <span class="grad">comunicar</span></h1>
       <p class="lead">Estratégia que vira resultado. Planejamos, criamos e anunciamos para a sua marca ser lembrada.</p>
       <div class="cta">
-        <a class="btn main" href="https://wa.me/5514997151440" id="wa-hero">Conversar no WhatsApp</a>
+        <a class="btn main" href="https://wa.me/5514997151440" target="_blank" rel="noopener" id="wa-hero">Conversar no WhatsApp</a>
       </div>
     </div>
     <div class="art" aria-hidden="true">
@@ -441,7 +443,7 @@ button.todas{cursor:pointer;font-family:inherit;background:none}
       <p class="lead">A Splash nasceu em 2015 em Botucatu com uma ideia simples: comunicação boa é a que ilumina o negócio do cliente. Não à toa, a nossa marca é uma lâmpada.</p>
       <p>À frente de tudo está o Lucas, publicitário, que acompanha cada cliente de perto, do briefing ao relatório. Você fala direto com quem pensa a sua estratégia.</p>
       <p>Atendemos marcas de Botucatu, Avaré, Bauru, Caraguatatuba, Campinas e Piraju, de saúde, advocacia, alimentação e turismo.</p>
-      <div class="cta"><a class="btn main" href="https://wa.me/5514997151440" id="wa-sobre">Quero conversar</a></div>
+      <div class="cta"><a class="btn main" href="https://wa.me/5514997151440" target="_blank" rel="noopener" id="wa-sobre">Quero conversar</a></div>
     </div>
   </div>
 </section>
@@ -453,9 +455,9 @@ button.todas{cursor:pointer;font-family:inherit;background:none}
     <h2>Vamos conversar sobre a sua marca?</h2>
     <p class="lead">Conta o que você precisa e a gente monta o plano.</p>
     <div class="contact">
-      <a href="https://wa.me/5514997151440" id="wa-contato"><span class="ci" aria-label="WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6z"/></svg></span><strong>(14) 99715-1440</strong></a>
-      <a href="https://www.instagram.com/splashcomunicacao/"><span class="ci" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><strong>Ver nosso perfil</strong></a>
-      <a href="https://www.facebook.com/splashcomunicacao"><span class="ci" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg></span><strong>Curta nossa página</strong></a>
+      <a href="https://wa.me/5514997151440" target="_blank" rel="noopener" id="wa-contato"><span class="ci" aria-label="WhatsApp"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6z"/></svg></span><strong>(14) 99715-1440</strong></a>
+      <a href="https://www.instagram.com/splashcomunicacao/" target="_blank" rel="noopener"><span class="ci" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span><strong>Ver nosso perfil</strong></a>
+      <a href="https://www.facebook.com/splashcomunicacao" target="_blank" rel="noopener"><span class="ci" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg></span><strong>Curta nossa página</strong></a>
       <a href="mailto:lucas@splashcomunicacao.net"><span class="ci" aria-label="E-mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg></span><strong>lucas@splashcomunicacao.net</strong></a>
     </div>
   </div>
@@ -474,11 +476,11 @@ button.todas{cursor:pointer;font-family:inherit;background:none}
   <div class="wrap">
     <img class="lg-escuro" src="assets/splash-horizontal-letras-brancas.png" alt="Splash Comunicação" width="640" height="220"><img class="lg-claro" src="assets/splash-horizontal-letras-pretas.png" alt="Splash Comunicação" width="640" height="220">
     <div class="fcontact">
-      <a class="fwa" href="https://wa.me/5514997151440"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6z"/></svg>(14) 99715-1440</a>
+      <a class="fwa" href="https://wa.me/5514997151440" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6z"/></svg>(14) 99715-1440</a>
       <div class="social">
-        <a href="https://www.instagram.com/splashcomunicacao/" aria-label="Instagram da Splash"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://www.instagram.com/splashcomunicacao/" target="_blank" rel="noopener" aria-label="Instagram da Splash"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
         <a href="mailto:lucas@splashcomunicacao.net" aria-label="E-mail da Splash"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg></a>
-        <a href="https://www.facebook.com/splashcomunicacao" aria-label="Facebook da Splash"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg></a>
+        <a href="https://www.facebook.com/splashcomunicacao" target="_blank" rel="noopener" aria-label="Facebook da Splash"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg></a>
       </div>
     </div>
     <span>Splash Comunicação · Botucatu (SP) · desde 2015</span>
@@ -487,7 +489,7 @@ button.todas{cursor:pointer;font-family:inherit;background:none}
 
 <button class="topo" id="topo" type="button" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button>
 
-<a class="wa" href="https://wa.me/5514997151440" aria-label="Conversar no WhatsApp" id="wa-float">
+<a class="wa" href="https://wa.me/5514997151440" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp" id="wa-float">
   <svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.3c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>
 </a>
 
@@ -528,12 +530,12 @@ document.documentElement.classList.add('js');
     ['du-pomar.png','Du Pomar','https://www.instagram.com/du_pomar/'],
     ['pousada-prainha.jpg','Pousada Morada da Prainha','https://www.instagram.com/moradadaprainha/'],
     ['anjos-de-branco.png','Home Care Anjos de Branco','https://www.instagram.com/homecareanjosdebranco/'],
-    ['provide.png','Provide Consultoria Imobiliária','',1],
+    ['provide.png','Provide Consultoria Imobiliária','https://www.instagram.com/imobiliariaprovide/',1],
     ['dra-nathalia.png','Clínica Médica Dra. Nathália','https://www.instagram.com/dra.nathaliabacchi/'],
     ['du-pomar-cantina.png','Du Pomar Cantina','https://www.instagram.com/dupomarcantina/'],
     ['bf-advogados.png','Bernabé e Franzolin Advogados','https://www.instagram.com/adv.bf/'],
     ['sorvetes-naturais.png','Sorvetes Naturais','https://www.instagram.com/sorvetesnaturaisoficial/'],
-    ['felipe-veronezi.png','Felipe Veronezi Neuropsicopedagogo','']
+    ['felipe-veronezi.png','Felipe Veronezi Neuropsicopedagogo','https://www.instagram.com/felipeneuropsicopedagogo/']
   ];
   const item = ([f,n,u,full],dup) => {
     const tag = u ? 'a' : 'div';
