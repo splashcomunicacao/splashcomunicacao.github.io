@@ -15,6 +15,7 @@
 <meta property="og:url" content="https://splashcomunicacao.net/">
 <meta property="og:image" content="https://splashcomunicacao.net/assets/compartilhar.jpg">
 <link rel="icon" type="image/png" href="/assets/icone.png">
+<script>(function(){var c=true;try{c=sessionStorage.getItem("splash-tema")!=="azul"}catch(e){}if(c)document.documentElement.classList.add("claro")})()</script>
 <style>
 /* fonte dos títulos: Signika (gratuita, licença SIL Open Font License). A Bree volta aqui se a Splash tiver a licença webfont. */
 @font-face{font-family:"Signika";src:url(/assets/signika-bold.woff2) format("woff2");font-weight:700;font-display:swap}
@@ -27,7 +28,7 @@
   --gradTxt:linear-gradient(100deg,#0b7fa6 0%,#0b7fa6 40%,#a42fb0 75%,#d4129f 100%);
   --t:"Signika","Trebuchet MS",Georgia,sans-serif;
 }
-:root.claro{color-scheme:light !important}
+:root.claro{color-scheme:only light !important}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -393,7 +394,7 @@ document.documentElement.classList.add('js');
   b.addEventListener('click', () => {
     const c = !r.classList.contains('claro');
     r.classList.toggle('claro', c);
-    try { c ? localStorage.removeItem('splash-tema') : localStorage.setItem('splash-tema', 'azul'); } catch (e) {}
+    try { c ? sessionStorage.removeItem('splash-tema') : sessionStorage.setItem('splash-tema', 'azul'); } catch (e) {}
     sync();
   });
   sync();

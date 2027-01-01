@@ -15,7 +15,7 @@
 <link rel="icon" type="image/png" href="/assets/icone.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Splash Comunicação","url":"https://splashcomunicacao.net/","description":"Splash Comunicação, agência de marketing digital em Botucatu (SP) desde 2015. Gestão de redes sociais, Reels, tráfego pago no Meta Ads, design e sites para negócios locais.","telephone":"+55 14 99715-1440","email":"lucas@splashcomunicacao.net","foundingDate":"2015","address":{"@type":"PostalAddress","addressLocality":"Botucatu","addressRegion":"SP","addressCountry":"BR"},"sameAs":["https://www.instagram.com/splashcomunicacao/","https://www.facebook.com/splashcomunicacao"]}</script>
 <meta name="description" content="Splash Comunicação, agência de marketing digital em Botucatu (SP) desde 2015. Gestão de redes sociais, Reels, tráfego pago no Meta Ads, design e sites para negócios locais.">
-<script>(function(){var c=true;try{c=localStorage.getItem("splash-tema")!=="azul"}catch(e){}if(c)document.documentElement.classList.add("claro")})()</script>
+<script>(function(){var c=true;try{c=sessionStorage.getItem("splash-tema")!=="azul"}catch(e){}if(c)document.documentElement.classList.add("claro")})()</script>
 <style>
 /* fonte dos títulos: Signika (gratuita, licença SIL Open Font License). A Bree volta aqui se a Splash tiver a licença webfont. */
 @font-face{font-family:"Signika";src:url(assets/signika-bold.woff2) format("woff2");font-weight:700;font-display:swap}
@@ -28,7 +28,7 @@
   --gradTxt:linear-gradient(100deg,#0b7fa6 0%,#0b7fa6 40%,#a42fb0 75%,#d4129f 100%);
   --t:"Signika","Trebuchet MS",Georgia,sans-serif;
 }
-:root.claro{color-scheme:light !important}
+:root.claro{color-scheme:only light !important}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -446,13 +446,6 @@ button.todas{cursor:pointer;font-family:inherit;background:none}
   </div>
 </section>
 
-<section class="band" id="novidades">
-  <div class="wrap">
-    <h2>Novidades</h2>
-    <div class="novs" id="novs"><article class="nov" style="background-image:url('/assets/novidades/aqua-splash-pantone.jpg');background-position:center top" data-data="2026-12-31"><span class="cred">Imagem: Pantone</span><div class="corpo"><time datetime="2026-12-31">31 de dezembro de 2026</time><h3>A Splash começa 2027 com mais azul</h3><p>A Pantone escolheu o Aqua Splash como cor do ano de 2027. A cor do ano já estava no nosso nome.</p><a class="mais" href="/novidades/identidade-2027/">Ler mais <span aria-hidden="true">›</span></a></div></article><article class="nov" style="background-image:url('/assets/novidades/perfil-google-foto.jpg');background-position:58% 50%" data-data="2026-12-31"><div class="corpo"><time datetime="2026-12-31">31 de dezembro de 2026</time><h3>Novo pacote para o Perfil da Empresa no Google</h3><p>Um serviço novo para deixar o perfil da sua empresa no Google completo e bem cuidado.</p><a class="mais" href="/novidades/perfil-google/">Ler mais <span aria-hidden="true">›</span></a></div></article><article class="nov" style="background-image:url('/assets/novidades/praia-litoral-norte.jpg');background-position:center top" data-data="2026-12-31"><div class="corpo"><time datetime="2026-12-31">31 de dezembro de 2026</time><h3>Anúncios trouxeram 104 conversas para uma pousada do litoral norte</h3><p>Em 15 dias de dezembro, os anúncios de uma pousada no litoral norte de São Paulo abriram 104 conversas com possíveis hóspedes.</p><a class="mais" href="/novidades/case-pousada/">Ler mais <span aria-hidden="true">›</span></a></div></article></div>
-    <a class="btn ghost todas" href="/novidades/">Ver todas as novidades</a>
-  </div>
-</section>
 
 
 <section class="band night" id="contato">
@@ -621,13 +614,6 @@ document.documentElement.classList.add('js');
   }
 }
 {
-  /* NOVIDADES: notícia com mais de 6 meses sai da página inicial; sem nenhuma recente, a seção some. */
-  const limite = new Date(); limite.setMonth(limite.getMonth() - 6);
-  const cards = [...document.querySelectorAll('#novs .nov')];
-  cards.forEach(c => { if (new Date(c.dataset.data + 'T12:00') < limite) c.remove(); });
-  if (!document.querySelector('#novs .nov')) document.getElementById('novidades').hidden = true;
-}
-{
   const sel = 'section h2, section .lead, .svc, .step, .split > div, .dep, .about .photo, .contact > a, .clientes .sub, .glass, .cta, .ig, .nov';
   const els = [...document.querySelectorAll(sel)].filter(e => !e.closest('.hero h1'));
   const parents = new Map();
@@ -649,7 +635,7 @@ document.documentElement.classList.add('js');
   b.addEventListener('click', () => {
     const c = !r.classList.contains('claro');
     r.classList.toggle('claro', c);
-    try { c ? localStorage.removeItem('splash-tema') : localStorage.setItem('splash-tema', 'azul'); } catch (e) {}
+    try { c ? sessionStorage.removeItem('splash-tema') : sessionStorage.setItem('splash-tema', 'azul'); } catch (e) {}
     sync();
   });
   sync();
